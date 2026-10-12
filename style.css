@@ -1,0 +1,80 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+
+body {
+  background: #d1edea;
+  min-height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 24px;
+}
+
+/* Telefoni */
+.phone {
+  width: 340px;
+  min-height: 700px;
+  background: #0c4a42;
+  border-radius: 32px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.status { color: #fff; display: flex; justify-content: space-between; padding: 14px 24px; font-weight: 600; }
+
+/* Koka jeshile */
+.header { color: #fff; padding: 10px 24px 50px; position: relative; height: 220px; }
+.header.small { height: 150px; }
+.header h2 { font-size: 28px; margin-top: 40px; }
+.header .pot { position: absolute; right: 24px; bottom: 40px; font-size: 80px; }
+.header .circle {
+  position: absolute; top: -50px; left: -50px;
+  width: 150px; height: 150px; border-radius: 50%;
+  background: #2f8f73; opacity: .5;
+}
+
+/* Karta e bardhë */
+.card {
+  flex: 1;
+  background: #f4f6f5;
+  border-radius: 28px 28px 0 0;
+  margin-top: -30px;
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.card h1 { color: #0c4a42; }
+
+.field {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0 14px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.field input { border: 0; outline: 0; flex: 1; font-size: 15px; background: none; }
+
+.forgot { text-align: right; font-size: 13px; color: #888; }
+
+.btn {
+  background: #0c4a42;
+  color: #fff;
+  border: 0;
+  height: 50px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.divider { text-align: center; color: #888; font-size: 13px; margin-top: 10px; }
+.social { display: flex; justify-content: center; gap: 14px; }
+.social span { background: #fff; width: 50px; height: 50px; border-radius: 14px; display: grid; place-items: center; font-weight: bold; }
+
+.footer { text-align: center; font-size: 14px; color: #888; margin-top: auto; }
+.footer a, .back { color: #0c4a42; font-weight: bold; text-decoration: none; }
+.back { color: #fff; font-weight: normal; }
