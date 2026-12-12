@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PISA Praktik | Dion Beha</title>
+  <meta name="description" content="Platformë në shqip për përgatitjen e nxënësve për PISA, me ushtrime në lexim, matematikë dhe shkencë. Dizajni dhe zhvillimi: Dion Beha.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#permbajtja">Kalo te përmbajtja</a>
+
+  <nav class="case-nav case-top wrap" aria-label="Navigimi">
+    <a href="../index.html">Dion Beha</a>
+    <a href="../index.html#projektet">Kthehu te projektet</a>
+  </nav>
+
+  <main class="wrap" id="permbajtja" tabindex="-1">
+    <header class="case-head">
+      <h1>PISA Praktik</h1>
+      <p>Platformë në shqip ku nxënësit përgatiten për PISA me ushtrime në lexim, matematikë dhe shkencë. E punuar për lëndën Mendimi Kompjuterik. Dizajnin dhe zhvillimin i ka bërë Dion Beha vetë.</p>
+      <ul class="tags" role="list" aria-label="Teknologjitë"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>Vercel</li></ul>
+    </header>
+
+    <figure class="case-image">
+      <img src="../assets/pisa-praktik.png" width="1800" height="1125" alt="Faqja hyrëse e PISA Praktik: titulli “Përgatitu për PISA me ushtrime që ndërtojnë kompetencë reale”, butonat për të filluar dhe një ilustrim i progresit në lexim, matematikë dhe shkencë.">
+    </figure>
+
+    <section class="case-block" aria-labelledby="problemi">
+      <h2 id="problemi">Problemi</h2>
+      <div>
+          <p>Nxënësi duhet të ushtrojë për PISA në shqip dhe ta kuptojë menjëherë ku gaboi. Mësuesi duhet të shohë kush ka nevojë për ndihmë. Platforma i sjell të dyja në një vend.</p>
+      </div>
+    </section>
+    <section class="case-block" aria-labelledby="procesi">
+      <h2 id="procesi">Procesi</h2>
+      <div>
+          <ul>
+            <li>Përmbajtja ka 26 pyetje në tri lëndë, të lidhura me kompetencat e PISA-s. Moduli më i madh është “Matematika në jetën e përditshme dhe financat”, me 17 pyetje në tri nivele vështirësie.</li>
+            <li>Në këtë modul pyetjet dalin një nga një, me skenar, të dhëna, ndihmë dhe shpjegim pas kontrollit.</li>
+            <li>Tri teste provuese me kohëmatës, pastaj rezultatet dhe analiza sipas kompetencave.</li>
+            <li>Tri role: nxënësi ushtron, mësuesi krijon klasa e teste dhe vlerëson përgjigjet e hapura, administratori aprovon mësuesit dhe eksporton të dhënat në CSV.</li>
+            <li>Përgjigjet vlerësohen në server dhe çdo rol sheh vetëm të dhënat që i takojnë.</li>
+            <li>Pamja: kokë e kuqe, sfond krem, tituj me Georgia dhe tekst me Arial.</li>
+          </ul>
+      </div>
+    </section>
+
+    <figure class="case-image case-image--mid">
+      <img src="../assets/pisa-praktik-pyetja.png" width="1800" height="1875" loading="lazy" alt="Pyetja 1 nga 17 e modulit të matematikës: skenari “Uljet e sezonit”, katër alternativa, përgjigjja e saktë 60 € me të gjelbër dhe shpjegimi poshtë saj.">
+    </figure>
+
+    <section class="case-block" aria-labelledby="rezultati">
+      <h2 id="rezultati">Rezultati</h2>
+      <div>
+          <p>Platforma është e publikuar në Vercel dhe kodi është publik në GitHub.</p>
+          <ul>
+            <li><a href="https://pisa-praktik-v2.vercel.app/">Hap PISA Praktik</a></li>
+            <li><a href="https://github.com/dionbeha048-create/pisa-praktik-v2">Shiko kodin në GitHub</a></li>
+          </ul>
+      </div>
+    </section>
+    <section class="case-block" aria-labelledby="mesova">
+      <h2 id="mesova">Çfarë mësova</h2>
+      <div>
+          <p>Mësova se shpjegimi pas përgjigjes ka po aq rëndësi sa vetë pyetja, sepse aty nxënësi e kupton ku gaboi. Mësova edhe ta lidh një faqe web me një databazë në Supabase, ku çdo rol sheh vetëm të dhënat që i takojnë.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="demo-titulli">
+      <h2 id="demo-titulli">Provo një pyetje</h2>
+      <p>Dy pyetje nga moduli i matematikës, të përshtatura për këtë faqe. Nuk duhet llogari.</p>
+      <div class="demo" id="demo">
+        <div class="progress">
+          <div class="progress__bar" id="demo-bar" role="progressbar" aria-label="Progresi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+          <span class="progress__value" id="demo-value" aria-hidden="true">0%</span>
+        </div>
+        <p class="demo__context" id="demo-context">Drini dëshiron të blejë atlete. Çmimi është 80 €, dhe dyqani ofron 25% zbritje.</p>
+        <h3 class="demo__question" id="demo-question" tabindex="-1">Sa paguan Drini për atletet pas zbritjes?</h3>
+        <div class="answers" id="demo-answers" role="group" aria-labelledby="demo-question">
+          <button type="button" class="answer">20 €</button>
+          <button type="button" class="answer">55 €</button>
+          <button type="button" class="answer">60 €</button>
+          <button type="button" class="answer">75 €</button>
+        </div>
+        <p class="feedback" id="demo-feedback" role="status"></p>
+        <button type="button" class="button" id="demo-next" hidden>Vazhdo</button>
+      </div>
+    </section>
+
+    <nav class="case-nav case-bottom" aria-label="Rastet">
+      <a href="../index.html#projektet">Kthehu te projektet</a>
+      <a href="platforma-pisa-2026.html">Rasti tjetër: Platforma PISA 2026</a>
+    </nav>
+  </main>
+
+  <footer class="footer wrap">
+    <p>Ndërtuar me HTML, CSS dhe JavaScript · © 2026 Dion Beha</p>
+  </footer>
+</body>
+</html>

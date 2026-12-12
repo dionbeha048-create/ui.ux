@@ -1,55 +1,126 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plantland</title>
-<link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-         <!-- LOGIN -->
-  <div class="phone">
-    <div class="status"><span>9:41</span><span></span></div>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dion Beha | Portofol</title>
+  <meta name="description" content="Portofoli i Dion Beha: PISA Praktik, Platforma PISA 2026 dhe hulumtim në shkolla.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#permbajtja">Kalo te përmbajtja</a>
 
-    <div class="header">
-      <div class="circle"></div>
-      <h2>Hello!<br>Welcome to<br>plantland</h2>
-      <div class="pot"></div>
+  <header class="intro wrap" id="fillimi">
+    <div>
+      <h1>Dion Beha</h1>
+      <p class="intro__role" lang="en">Educational Technology Student | Aspiring EdTech Specialist</p>
+      <p class="intro__tagline" lang="en">Bridging Education and Technology to Create Better Learning Experiences.</p>
     </div>
+    <ul class="social" role="list" aria-label="Lidhjet sociale">
+      <li><a href="https://github.com/dionbeha048-create">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/dion-beha-b9b240456/">LinkedIn</a></li>
+      <li><a href="mailto:dionbeha048@gmail.com">Email</a></li>
+    </ul>
+  </header>
 
-    <div class="card">
-      <h1>Login</h1>
-      <div class="field"> <input type="email" placeholder="Email"></div>
-      <div class="field"> <input type="password" placeholder="Password"></div>
-      <a href="#" class="forgot">Forgot Password?</a>
-      <button class="btn">Login</button>
+  <nav class="menu" aria-label="Menyja kryesore">
+    <ul class="wrap" role="list">
+      <li><a href="#rreth">Rreth</a></li>
+      <li><a href="#pervoja">Përvoja</a></li>
+      <li><a href="#projektet">Projektet</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
 
-      <p class="divider">Or login with</p>
-      <div class="social"><span>f</span><span>G</span><span></span></div>
+  <main class="wrap" id="permbajtja" tabindex="-1">
 
-      <p class="footer">Don't have account? <a href="#">Sign Up</a></p>
-    </div>
-  </div>
+    <section class="section" id="rreth" aria-labelledby="rreth-titulli">
+      <h2 id="rreth-titulli">Rreth</h2>
+      <div class="prose">
+        <p>Jam student në Fakultetin e Edukimit, Universiteti i Prishtinës, në programin Teknologji Arsimore. Kam interes në zhvillimin e aplikacioneve web, dizajnin UI/UX, programimin dhe inteligjencën artificiale. Më intereson mënyra se si teknologjia mund të përdoret për të krijuar përvoja më të mira të të nxënit dhe zgjidhje praktike për arsimin.</p>
+      </div>
+    </section>
 
-  <!-- SIGN UP -->
-  <div class="phone">
-    <div class="status"><span>9:41</span><span>
-    </span></div>
+    <section class="section" id="pervoja" aria-labelledby="pervoja-titulli">
+      <h2 id="pervoja-titulli">Përvoja</h2>
+      <div class="entry">
+        <p class="entry__period">Tetor–Dhjetor 2026</p>
+        <div>
+          <h3>Përvoja dhe zhvillimi profesional</h3>
+          <ul class="entry__points">
+            <li>Krijimin dhe organizimin e ndërfaqeve web.</li>
+            <li>Përdorimin e HTML, CSS dhe JavaScript.</li>
+            <li>Organizimin e databazave dhe integrimin e Supabase.</li>
+            <li>Menaxhimin e versioneve dhe projekteve përmes GitHub.</li>
+            <li>Publikimin e aplikacioneve përmes Vercel dhe GitHub Pages.</li>
+            <li>Zbatimin e parimeve bazë të dizajnit UI/UX.</li>
+          </ul>
+          <p>Studim: Teknologji Arsimore, Fakulteti i Edukimit, Universiteti i Prishtinës (viti i parë)</p>
+        </div>
+      </div>
+    </section>
 
-    <div class="header small">
-      <div class="circle"></div>
-      <a href="#" class="back">← Back to login</a>
-      <h2>Sign Up</h2>
-    </div>
+    <section class="section" id="mjetet" aria-labelledby="mjetet-titulli">
+      <h2 id="mjetet-titulli">Mjetet</h2>
+      <ul class="tags" role="list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Supabase</li>
+        <li>PostgreSQL</li>
+        <li>Git</li>
+        <li>GitHub</li>
+        <li>GitHub Desktop</li>
+        <li>Vercel</li>
+        <li>GitHub Pages</li>
+        <li>Mjete të inteligjencës artificiale për kërkim, planifikim dhe zhvillim</li>
+      </ul>
+    </section>
 
-    <div class="card">
-      <div class="field"> <input type="email" placeholder="Email"></div>
-      <div class="field"> <input type="password" placeholder="Password"></div>
-      <div class="field"> <input type="password" placeholder="Confirm Password"></div>
-      <div class="field"> <input type="tel" placeholder="Phone"></div>
-      <button class="btn">Sign Up</button>
-    </div>
-  </div>
+    <section class="section" id="projektet" aria-labelledby="projektet-titulli">
+      <h2 id="projektet-titulli">Projektet</h2>
+      <ul class="cards" role="list">
+        <li class="card card--main">
+          <img src="assets/pisa-praktik.png" width="1800" height="1125" alt="Faqja hyrëse e PISA Praktik: titulli “Përgatitu për PISA me ushtrime që ndërtojnë kompetencë reale”, butonat për të filluar dhe një ilustrim i progresit në lexim, matematikë dhe shkencë.">
+          <div class="card__body">
+            <h3><a href="rastet/pisa-praktik.html">PISA Praktik</a></h3>
+            <p>Platformë në shqip ku nxënësit ushtrojnë lexim, matematikë dhe shkencë për PISA. Ka shpjegim pas çdo përgjigjeje me alternativa, teste provuese me kohëmatës dhe panele për mësuesin e administratorin. Punë individuale për lëndën Mendimi Kompjuterik.</p>
+            <ul class="tags" role="list" aria-label="Teknologjitë"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>Vercel</li></ul>
+          </div>
+        </li>
+        <li class="card">
+          <img src="assets/platforma-pisa-2026.png" width="1800" height="1125" loading="lazy" alt="Paneli i administratorit me të dhëna shembull: numrat e shkollës, performanca sipas fushës, kodi i shkollës dhe butonat për eksport në PDF dhe Excel.">
+          <div class="card__body">
+            <h3><a href="rastet/platforma-pisa-2026.html">Platforma PISA 2026</a></h3>
+            <p>Platformë e pavarur e-learning në shqip për PISA 2026, me role për nxënësin, mësuesin dhe administratorin e shkollës, statistika vizuale dhe raporte në PDF dhe Excel.</p>
+            <ul class="tags" role="list" aria-label="Teknologjitë"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SVG</li></ul>
+          </div>
+        </li>
+        <li class="card card--text">
+          <div class="card__body">
+            <h3><a href="rastet/metodat-hulumtuese.html">Projekti 1: Metodat hulumtuese</a></h3>
+            <p>Dizajn hulumtimi në shkolla nga grupi G07, me pyetësor anonim, intervista me stafin dhe vizitë në një shkollë në Prishtinë.</p>
+            <ul class="tags" role="list" aria-label="Metodat"><li>Pyetësor</li><li>Intervistë</li><li>Worksheet</li></ul>
+          </div>
+        </li>
+      </ul>
+    </section>
 
+    <section class="section" id="kontakt" aria-labelledby="kontakt-titulli">
+      <h2 id="kontakt-titulli">Kontakt</h2>
+      <dl class="contact">
+        <div><dt>Email</dt><dd><a href="mailto:dionbeha048@gmail.com">dionbeha048@gmail.com</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/dion-beha-b9b240456/">linkedin.com/in/dion-beha-b9b240456</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/dionbeha048-create">github.com/dionbeha048-create</a></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>Ndërtuar me HTML, CSS dhe JavaScript · © 2026 Dion Beha</p>
+  </footer>
 </body>
 </html>
